@@ -1,0 +1,18 @@
+Boşluk overwrites the free space of your phone or SD card. This makes deleted data much harder to recover.
+
+The name is Turkish for "empty space" and is said "bosh-LOOK". It can also be written Bosluk.
+
+How it works: the app writes files in its own directory until the storage is full, syncs them to storage, then deletes them.
+
+Options:
+- Zeroes, fast random or cryptographic random data
+- Fill the file table with up to 20000 empty files, to push out old file names
+
+No root, no internet permission, no trackers, no ads. Free software (AGPL-3.0-or-later). A rewrite and continuation of Extirpater by Divested Computing Group.
+
+Please know the limits:
+- Flash storage uses wear levelling and spare blocks, so no app can guarantee that all old data is overwritten.
+- Before you sell a device, do a factory reset. This app is only an extra step.
+- It does not touch your files or other apps' data, and it does not free up space.
+- The storage is full for a while. Other apps may misbehave, and Android may clear their caches.
+- Using it too often wears out flash storage.

@@ -1,0 +1,21 @@
+Burrow, gizliliği öne koyan bir XMPP (Jabber) sohbet uygulamasıdır. Conversations'ın bir fork'udur ve standart her XMPP sunucusuyla çalışır.
+
+<ul>
+<li>Tor içinde gelir, Snowflake ve obfs4 köprülerini destekler. Tor açıkken uygulama hiçbir zaman doğrudan bağlantıya geçmez.</li>
+<li>OMEMO ile uçtan uca şifreleme</li>
+<li>Mesajlar, anahtarlar ve dosyalar telefonda şifreli tutulur</li>
+<li>Ekran kilidi, parmak izi ya da parolayla uygulama kilidi</li>
+<li>Ripple gibi uygulamalarla çalışan panik düğmesi</li>
+<li>Fotoğraf ve videolardaki konum, kamera ve zaman bilgileri gönderilmeden önce silinir</li>
+<li>Bildirimler varsayılan olarak göndereni ve mesajı gizler</li>
+<li>Yazıyor, okundu ve çevrimiçi bilgileri varsayılan olarak kapalı ya da sınırlıdır</li>
+</ul>
+
+Sınırlarını bilin:
+<ul>
+<li>XMPP sunucunuz kiminle ne zaman konuştuğunuzu yine görür.</li>
+<li>Tor, IP adresinizi gizler, hesabınızı gizlemez.</li>
+<li>Anlık bildirim (push) yoktur. Uygulamanın pil kısıtlaması olmadan arka planda çalışmasına izin verin.</li>
+</ul>
+
+Bu, özel mülk kod içermeyen libre sürümdür. Burrow'un Conversations projesiyle bir bağı yoktur.

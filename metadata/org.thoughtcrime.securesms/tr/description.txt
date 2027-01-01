@@ -1,0 +1,17 @@
+Uçtan uca şifreli mesajlaşma uygulaması Signal'in resmî olmayan bir fork'udur. Signal Messenger tarafından geliştirilmez, onaylanmaz ve desteklenmez.
+
+<b>Kurmadan önce:</b> Bu uygulamanın paket adı resmî Signal ile aynı, imzası ise farklıdır. İkisi yan yana kurulamaz ve bu uygulama resmî uygulamayı güncelleyemez. Önce resmî uygulamayı kaldırmanız gerekir, bu da telefondaki mesajlarını siler. Kaldırmadan önce yedek alın.
+
+Bu fork'un ekledikleri:
+<ul>
+<li>Parolayla korunan veritabanı ve ayrı bir ekran kilidi</li>
+<li>Kilitlenince belleği temizleme ve genişletilmiş otomatik kilit</li>
+<li>SOCKS5 ve Orbot vekil sunucu desteği</li>
+<li>Tanınmayan kişileri engelleme ve grup davetlerini denetleme</li>
+<li>Yedekleme sıklığını ve saklanan yedek sayısını seçme</li>
+<li>Tek görüntülük medyayı saklama ve uzaktan silme isteklerini yok sayma seçenekleri</li>
+<li>Google Haritalar yerine OpenStreetMap</li>
+<li>MobileCoin ödemeleri kaldırıldı</li>
+</ul>
+
+Bu özelliklerin bir kısmı Molly ve Signal-JW projelerinden gelir.

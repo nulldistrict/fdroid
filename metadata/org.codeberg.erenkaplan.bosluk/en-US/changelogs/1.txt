@@ -1,0 +1,7 @@
+First version of Boşluk, a rewrite of Extirpater.
+- New app that installs next to Extirpater
+- Written data is synced to storage
+- Write errors are no longer shown as success
+- The last 20 MB are filled too
+- Zeroes option writes real zeroes
+- Keeps running in the background and after screen rotation

@@ -1,0 +1,1 @@
+- The app now tells you before the start that Android may warn about full storage. This is expected, and the space is free again at the end.

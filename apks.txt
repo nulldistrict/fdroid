@@ -1,0 +1,9 @@
+# sha256  dosya  kaynak adres
+d7efde718e399578b927b8961dac8e277b15e52c1450f531760926a954805db3  com.github.nulldistrict.sunday_1.apk  https://github.com/nulldistrict/sunday-android/releases/download/v0.1.0/sunday-0.1.0.apk
+c9c7cfd6807e0763a8c0a61c211419e0f3f8824a03ff93c5b5eed82ab9f12753  com.github.nulldistrict.sunday_2.apk  https://github.com/nulldistrict/sunday-android/releases/download/v0.1.1/sunday-0.1.1.apk
+4157bea648a9290e323ce68747f5fcb50f79a7c3f289a4e079b888ff91c69c36  org.codeberg.erenkaplan.bosluk_1.apk  https://codeberg.org/erenkaplan/bosluk/releases/download/v1.0.0/bosluk-1.0.0.apk
+4ad5116ce67ae0fa540456aecfc0b208e1d970036e420a4ee14e4fb095d72b0a  org.codeberg.erenkaplan.bosluk_2.apk  https://codeberg.org/erenkaplan/bosluk/releases/download/v1.0.1/bosluk-1.0.1.apk
+129f8427f918e32bef2981d213e18af43e79d502cbb1eb5bf251af4838ffec30  org.codeberg.erenkaplan.burrow_10001.apk  https://codeberg.org/erenkaplan/burrow/releases/download/v0.1.0/org.codeberg.erenkaplan.burrow-0.1.0%2Blibre-armeabi-v7a.apk
+4f8eec9ecc514d45ec753bdc63bd4371171f489e919f9f251e12c1180cbadb88  org.codeberg.erenkaplan.burrow_10003.apk  https://codeberg.org/erenkaplan/burrow/releases/download/v0.1.0/org.codeberg.erenkaplan.burrow-0.1.0%2Blibre-x86_64.apk
+08ca06baf113ed39d067cbbf6b8c53342961714d6eece2e449658e269bc2b512  org.codeberg.erenkaplan.burrow_10004.apk  https://codeberg.org/erenkaplan/burrow/releases/download/v0.1.0/org.codeberg.erenkaplan.burrow-0.1.0%2Blibre-arm64-v8a.apk
+6daf15f88056d8fb21b2c328dd9049ecf2aefde619a6a870ea7a185fff869af0  org.thoughtcrime.securesms_178204.apk  https://github.com/nulldistrict/Signal-Android/releases/download/v8.36.3-EK/fork-release.apk

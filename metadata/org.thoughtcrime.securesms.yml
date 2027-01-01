@@ -1,0 +1,20 @@
+Categories:
+  - Internet
+License: AGPL-3.0-only
+AuthorName: Eren Kaplan
+SourceCode: https://github.com/nulldistrict/Signal-Android
+Changelog: https://github.com/nulldistrict/Signal-Android/releases
+AntiFeatures:
+  NonFreeDep:
+    en-US: Includes Google Play Services libraries, used for push notifications among other things.
+    tr: Anlık bildirimler gibi işlevler için Google Play Hizmetleri kitaplıklarını içerir.
+  TetheredNet:
+    en-US: Works only with Signal's own servers.
+    tr: Yalnızca Signal'in kendi sunucularıyla çalışır.
+Builds:
+  - versionName: 8.36.3
+    versionCode: 178204
+    commit: v8.36.3-EK
+AllowedAPKSigningKeys: 4a13e6b65b85a6a96204b584c505540476615852cde1e6e8782bc1bb47c3cdb6
+CurrentVersion: 8.36.3
+CurrentVersionCode: 178204

@@ -1,0 +1,21 @@
+Burrow is an XMPP (Jabber) chat app that puts privacy first. It is a fork of Conversations and works with any standard XMPP server.
+
+<ul>
+<li>Tor built in, with Snowflake and obfs4 bridges. With Tor on, the app never falls back to a direct connection.</li>
+<li>OMEMO end-to-end encryption</li>
+<li>Messages, keys and files are encrypted on the phone</li>
+<li>App lock with your screen lock, fingerprint or a passphrase</li>
+<li>Panic button support for apps such as Ripple</li>
+<li>Location, camera details and timestamps are removed from photos and videos before sending</li>
+<li>Notifications hide the sender and the message by default</li>
+<li>Typing, read markers and presence are off or limited by default</li>
+</ul>
+
+Please know the limits:
+<ul>
+<li>Your XMPP server still sees who you talk to and when.</li>
+<li>Tor hides your IP address, not your account.</li>
+<li>There are no push notifications. Allow the app to run in the background without battery restrictions.</li>
+</ul>
+
+This is the libre build, which contains no proprietary code. Burrow is not affiliated with the Conversations project.

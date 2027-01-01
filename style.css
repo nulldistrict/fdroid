@@ -1,0 +1,68 @@
+/* nulldistrict.github.io ile aynı renkler ve yazı tipi */
+@font-face{font-family:"IBM Plex Mono";src:url("/fonts/ibm-plex-mono/IBMPlexMono-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"IBM Plex Mono";src:url("/fonts/ibm-plex-mono/IBMPlexMono-Medium.woff2") format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"IBM Plex Mono";src:url("/fonts/ibm-plex-mono/IBMPlexMono-SemiBold.woff2") format("woff2");font-weight:600 700;font-display:swap}
+
+:root {
+  color-scheme: dark;
+  --background: #1c1c1c;
+  --foreground: #fff;
+  --accent: #e00712;
+  --sand: #cfa36e;
+  --muted: #aaa8a1;
+  --code-background: #050606;
+  --code-border: #655b50;
+  --code-border-width: 2px;
+}
+@media (prefers-color-scheme: light) {
+  :root {
+    color-scheme: light;
+    --background: #f7f7f5;
+    --foreground: #1c1c1c;
+    --sand: #806039;
+    --muted: #626262;
+    --code-background: #ebebeb;
+    --code-border: #a3a3a3;
+    --code-border-width: 2px 0 0 2px;
+  }
+}
+
+* { box-sizing: border-box; }
+body {
+  width: min(100%, 830px);
+  margin: 0;
+  padding: 48px 55px 80px;
+  background: var(--background);
+  color: var(--foreground);
+  font: 500 16px/1.65 "IBM Plex Mono", "Cascadia Mono", Consolas, monospace;
+  overflow-wrap: anywhere;
+}
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { background: var(--accent); color: #fff; text-decoration: none; }
+a:focus-visible { outline: 1px dashed var(--foreground); outline-offset: 3px; }
+p { margin: 0 0 1.25rem; }
+h1, h2 { margin: 0; font-size: 1rem; font-weight: 600; }
+
+header { margin-bottom: 3rem; padding-bottom: 45px; border-bottom: 1px solid var(--accent); }
+.site, .site:hover { color: var(--accent); background: none; font-size: 1.1rem; font-weight: 600; letter-spacing: .08em; text-decoration: none; }
+nav { display: flex; flex-wrap: wrap; gap: 5px 24px; margin-top: 1.5rem; }
+
+.app { display: grid; grid-template-columns: 72px 1fr; gap: 0 24px; margin-bottom: 3rem; }
+.app img { width: 72px; height: 72px; border-radius: 22%; filter: grayscale(1); }
+.app:hover img, .app:focus-within img { filter: none; }
+.app .top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0 1rem; }
+.meta { color: var(--sand); font-size: .75rem; }
+.app p { margin: .25rem 0 .5rem; color: var(--muted); font-size: .85rem; font-weight: 400; }
+.app .links { display: flex; gap: 1.25rem; font-size: .85rem; }
+
+.add { margin-top: 4rem; }
+.add h2 { margin-bottom: 1rem; }
+pre { margin: 0 0 1.25rem; padding: 1rem; white-space: pre-wrap; background: var(--code-background); border: solid var(--code-border); border-width: var(--code-border-width); font-family: inherit; font-size: .85rem; font-weight: 400; }
+.qr { display: block; width: 148px; height: 148px; }
+
+@media (max-width: 600px) {
+  body { padding: 28px 20px 56px; }
+  header { padding-bottom: 28px; margin-bottom: 2rem; }
+  .app { grid-template-columns: 48px 1fr; gap: 0 16px; }
+  .app img { width: 48px; height: 48px; }
+}

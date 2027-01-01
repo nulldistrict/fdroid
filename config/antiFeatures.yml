@@ -1,0 +1,7 @@
+---
+NonFreeDep:
+  name: Non-free dependencies
+  description: This app contains or depends on non-free software.
+TetheredNet:
+  name: Tethered network services
+  description: This app only works with one specific network service.

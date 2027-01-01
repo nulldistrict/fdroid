@@ -1,0 +1,17 @@
+An unofficial fork of Signal, the end-to-end encrypted messenger. It is not made, approved or supported by Signal Messenger.
+
+<b>Before you install:</b> this app has the same package name as the official Signal app but a different signature. The two cannot be installed side by side, and this one cannot update the official app. You have to uninstall the official app first, which deletes its messages from the phone. Make a backup before that.
+
+Added by this fork:
+<ul>
+<li>Database protected by a passphrase, with a separate screen lock</li>
+<li>Memory wipe on lock and extended automatic locking</li>
+<li>SOCKS5 and Orbot proxy support</li>
+<li>Blocking of unknown contacts and control over group invitations</li>
+<li>Choice of backup frequency and number of backups kept</li>
+<li>Options to keep view-once media and to ignore remote delete requests</li>
+<li>OpenStreetMap instead of Google Maps</li>
+<li>MobileCoin payments removed</li>
+</ul>
+
+Some of these features come from Molly and Signal-JW.

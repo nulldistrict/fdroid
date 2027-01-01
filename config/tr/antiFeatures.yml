@@ -1,0 +1,7 @@
+---
+NonFreeDep:
+  name: Özgür olmayan bağımlılıklar
+  description: Bu uygulama özgür olmayan yazılım içerir ya da ona bağımlıdır.
+TetheredNet:
+  name: Tek bir ağ hizmetine bağlı
+  description: Bu uygulama yalnızca belirli bir ağ hizmetiyle çalışır.

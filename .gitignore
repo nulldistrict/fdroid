@@ -1,0 +1,12 @@
+# APK'lar git'e girmez, apks.txt'ten indirilir
+*.apk
+# Anahtar ve parolalar
+*.jks
+*.p12
+*.keystore
+*.env
+# fdroidserver ara dosyaları
+/tmp/
+/repo/status/
+/archive/
+/_site/

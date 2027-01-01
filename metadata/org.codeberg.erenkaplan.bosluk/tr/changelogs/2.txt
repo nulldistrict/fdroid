@@ -1,0 +1,1 @@
+- Uygulama artık başlamadan önce Android'in depolama alanının dolduğunu bildirebileceğini söylüyor. Bu beklenen bir durumdur, işlem bitince alan yeniden boşalır.

@@ -1,0 +1,20 @@
+Categories:
+  - Internet
+License: GPL-3.0-only
+AuthorName: Eren Kaplan
+SourceCode: https://codeberg.org/erenkaplan/burrow
+IssueTracker: https://codeberg.org/erenkaplan/burrow/issues
+Changelog: https://codeberg.org/erenkaplan/burrow/releases
+Builds:
+  - versionName: 0.1.0+libre
+    versionCode: 10001
+    commit: v0.1.0
+  - versionName: 0.1.0+libre
+    versionCode: 10003
+    commit: v0.1.0
+  - versionName: 0.1.0+libre
+    versionCode: 10004
+    commit: v0.1.0
+AllowedAPKSigningKeys: f831a2c734130d6d7d6062f43fc14e778c058a7d424ac440912f12ce38313f60
+CurrentVersion: 0.1.0+libre
+CurrentVersionCode: 10004

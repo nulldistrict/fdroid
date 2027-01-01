@@ -1,0 +1,5 @@
+Signal 8.36.3 temel alınmıştır.
+- Google Haritalar yerine OpenStreetMap kullanılır, konumla gönderilen harita bağlantısı seçilebilir
+- Tek görüntülük medya kişi bazında saklanabilir ve görüntüleyiciden kaydedilebilir
+- Bağış ve davet girişleri kaldırıldı
+- Çökme düzeltmeleri

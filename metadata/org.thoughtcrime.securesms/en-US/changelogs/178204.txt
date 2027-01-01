@@ -1,0 +1,5 @@
+Based on Signal 8.36.3.
+- OpenStreetMap replaces Google Maps, and you can choose the map link sent with a location
+- View-once media can be kept per contact and saved from the viewer
+- Donate and invite entries are removed
+- Crash fixes

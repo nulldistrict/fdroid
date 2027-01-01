@@ -1,0 +1,7 @@
+Boşluk'un ilk sürümü. Extirpater yeniden yazıldı.
+- Extirpater'ın yanına ayrı bir uygulama olarak kurulur
+- Yazılan veriler depolamaya işlenir
+- Yazma hataları artık başarı gibi gösterilmez
+- Son 20 MB da doldurulur
+- Sıfır seçeneği gerçekten sıfır yazar
+- Arka planda ve ekran döndürülünce çalışmaya devam eder

@@ -1,0 +1,18 @@
+Boşluk, telefonunuzun veya SD kartınızın boş alanının üzerine veri yazar. Böylece silinmiş verileri geri getirmek çok daha zorlaşır.
+
+Türkçe klavyesi olmayanlar adını Bosluk diye de yazabilir.
+
+Nasıl çalışır: Uygulama, depolama alanı dolana kadar kendi klasörüne dosya yazar, verilerin depolamaya işlendiğinden emin olur ve sonra bu dosyaları siler.
+
+Seçenekler:
+- Sıfır, hızlı rastgele veya kriptografik rastgele veri
+- Eski dosya adlarının üzerine yazılmasına yardımcı olmak için dosya tablosunu en fazla 20000 boş dosyayla doldurma
+
+Root gerekmez. İnternet izni, izleyici ve reklam yoktur. Özgür yazılımdır (AGPL-3.0-or-later). Divested Computing Group tarafından geliştirilen Extirpater uygulamasının yeniden yazılmış devamıdır.
+
+Sınırlarını bilin:
+- Flash bellekler aşınma dengeleme ve yedek bloklar kullanır. Bu yüzden hiçbir uygulama tüm eski verilerin üzerine yazılacağını garanti edemez.
+- Cihazınızı satmadan önce fabrika ayarlarına sıfırlayın. Bu uygulama yalnızca ek bir adımdır.
+- Dosyalarınıza ve diğer uygulamaların verilerine dokunmaz. Yer de açmaz.
+- Depolama alanı bir süre tamamen dolar. Diğer uygulamalar düzgün çalışmayabilir ve Android onların önbelleklerini temizleyebilir.
+- Çok sık kullanmak flash belleği yıpratır.
